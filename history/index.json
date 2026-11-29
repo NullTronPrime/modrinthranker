@@ -677,8 +677,21 @@
    "status": {
     "approved": 170973
    }
+  },
+  {
+   "date": "2026-11-29",
+   "new": 124,
+   "changed": 95855,
+   "removed": 67,
+   "projects": 170973,
+   "downloads": 20904841348,
+   "followers": 4423440,
+   "versions": 1606011,
+   "status": {
+    "approved": 170973
+   }
   }
  ],
- "last_full": "2026-11-22",
- "census": "2026-11-28"
+ "last_full": "2026-11-29",
+ "census": "2026-11-29"
 }
