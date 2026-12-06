@@ -1,25 +1,25 @@
 {
- "generated": 1796563282,
- "projects": 171359,
- "authors": 73896,
- "users": 73894,
- "teams": 162735,
- "deps": 28033,
+ "generated": 1796572035,
+ "projects": 171513,
+ "authors": 73963,
+ "users": 73963,
+ "teams": 162852,
+ "deps": 28032,
  "modrinth_statistics": {
   "projects": 171515,
-  "versions": 1625093,
+  "versions": 1625151,
   "authors": 73965,
-  "files": 1761736
+  "files": 1761803
  },
- "facets": 6030,
- "facet_boards": 6030,
+ "facets": 6028,
+ "facet_boards": 6028,
  "project_shards": 35,
  "depended": 5102,
  "download_curve": {
-  "count": 171359,
-  "max": 296722729,
-  "median": 567,
-  "total": 21085372411
+  "count": 171513,
+  "max": 296779876,
+  "median": 568,
+  "total": 21090802590
  },
  "mod_trends": {
   "count": 2052
