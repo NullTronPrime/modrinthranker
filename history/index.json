@@ -800,13 +800,12 @@
    "new": 122,
    "changed": 141216,
    "removed": 50,
-   "projects": 171585,
-   "downloads": 21132049100,
-   "followers": 4452616,
-   "versions": 1628380,
+   "projects": 171664,
+   "downloads": 21147240205,
+   "followers": 4454099,
+   "versions": 1630020,
    "status": {
-    "approved": 171583,
-    "withheld": 2
+    "approved": 171664
    }
   }
  ],
