@@ -1,5 +1,5 @@
 {
- "generated": 1796833797,
+ "generated": 1796835637,
  "projects": 171664,
  "authors": 74022,
  "users": 74020,
@@ -7,9 +7,9 @@
  "deps": 28047,
  "modrinth_statistics": {
   "projects": 171748,
-  "versions": 1636285,
+  "versions": 1636371,
   "authors": 74049,
-  "files": 1774091
+  "files": 1774184
  },
  "facets": 6045,
  "facet_boards": 6045,
