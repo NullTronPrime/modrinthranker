@@ -1,29 +1,29 @@
 {
- "generated": 1797018675,
- "projects": 171759,
- "authors": 74069,
- "users": 74068,
+ "generated": 1797030940,
+ "projects": 171820,
+ "authors": 74091,
+ "users": 74091,
  "teams": 163074,
- "deps": 28146,
+ "deps": 28153,
  "modrinth_statistics": {
-  "projects": 171806,
-  "versions": 1645467,
-  "authors": 74093,
-  "files": 1783976
+  "projects": 171808,
+  "versions": 1645807,
+  "authors": 74092,
+  "files": 1784328
  },
- "facets": 6051,
- "facet_boards": 6051,
+ "facets": 6055,
+ "facet_boards": 6055,
  "project_shards": 35,
- "depended": 5155,
+ "depended": 5159,
  "download_curve": {
-  "count": 171759,
-  "max": 299405585,
-  "median": 579,
-  "total": 21220139302
+  "count": 171820,
+  "max": 299633389,
+  "median": 582,
+  "total": 21232681833
  },
  "mod_trends": {
-  "count": 2053
+  "count": 2054
  },
  "deps_ranked": 3433,
- "dep_projects_crawled": 3611
+ "dep_projects_crawled": 3612
 }
