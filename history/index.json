@@ -852,14 +852,12 @@
    "new": 102,
    "changed": 142777,
    "removed": 40,
-   "projects": 171821,
-   "downloads": 21244706332,
-   "followers": 4468587,
-   "versions": 1646344,
+   "projects": 171829,
+   "downloads": 21267951579,
+   "followers": 4470352,
+   "versions": 1649060,
    "status": {
-    "approved": 171819,
-    "unlisted": 1,
-    "withheld": 1
+    "approved": 171829
    }
   }
  ],
