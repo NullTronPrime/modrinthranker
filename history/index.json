@@ -930,14 +930,12 @@
    "new": 279,
    "changed": 168343,
    "removed": 27,
-   "projects": 172358,
-   "downloads": 21421276426,
-   "followers": 4485038,
-   "versions": 1665747,
+   "projects": 172544,
+   "downloads": 21427642326,
+   "followers": 4485903,
+   "versions": 1668828,
    "status": {
-    "approved": 172356,
-    "unlisted": 1,
-    "withheld": 1
+    "approved": 172544
    }
   }
  ],
