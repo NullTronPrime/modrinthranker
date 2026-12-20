@@ -3230,5 +3230,19 @@
   "new": 0,
   "changed": 10974,
   "removed": 0
+ },
+ {
+  "t": 1797782917,
+  "date": "2026-12-20T16",
+  "projects": 172792,
+  "downloads": 21512547617,
+  "followers": 4492657,
+  "versions": 1677321,
+  "status": {
+   "approved": 172792
+  },
+  "new": 0,
+  "changed": 11603,
+  "removed": 0
  }
 ]
