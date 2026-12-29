@@ -1067,8 +1067,22 @@
    "status": {
     "approved": 174282
    }
+  },
+  {
+   "date": "2026-12-29",
+   "new": 440,
+   "changed": 105838,
+   "removed": 46,
+   "projects": 174282,
+   "downloads": 21823428171,
+   "followers": 4522237,
+   "versions": 1712390,
+   "status": {
+    "approved": 174281,
+    "withheld": 1
+   }
   }
  ],
  "last_full": "2026-12-27",
- "census": "2026-12-28"
+ "census": "2026-12-29"
 }
