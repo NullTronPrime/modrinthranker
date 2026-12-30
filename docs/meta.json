@@ -1,15 +1,15 @@
 {
- "generated": 1798590710,
+ "generated": 1798617290,
  "projects": 174391,
- "authors": 75203,
+ "authors": 75204,
  "users": 75203,
  "teams": 165577,
  "deps": 28420,
  "modrinth_statistics": {
-  "projects": 174435,
-  "versions": 1717263,
-  "authors": 75219,
-  "files": 1862516
+  "projects": 174615,
+  "versions": 1718924,
+  "authors": 75238,
+  "files": 1864283
  },
  "facets": 6159,
  "facet_boards": 6159,
@@ -17,12 +17,12 @@
  "depended": 5219,
  "download_curve": {
   "count": 174391,
-  "max": 310548461,
+  "max": 310689843,
   "median": 601,
-  "total": 21846914604
+  "total": 21855366179
  },
  "mod_trends": {
-  "count": 2065
+  "count": 2066
  },
  "deps_ranked": 3486,
  "dep_projects_crawled": 3624
