@@ -1099,14 +1099,12 @@
    "new": 306,
    "changed": 103648,
    "removed": 81,
-   "projects": 174616,
-   "downloads": 21893123773,
-   "followers": 4528565,
-   "versions": 1721387,
+   "projects": 174768,
+   "downloads": 21901410346,
+   "followers": 4529999,
+   "versions": 1724667,
    "status": {
-    "approved": 174613,
-    "withheld": 1,
-    "unlisted": 2
+    "approved": 174768
    }
   }
  ],
