@@ -3800,5 +3800,19 @@
   "new": 0,
   "changed": 12073,
   "removed": 0
+ },
+ {
+  "t": 1798763014,
+  "date": "2027-01-01T00",
+  "projects": 174768,
+  "downloads": 21917786074,
+  "followers": 4530996,
+  "versions": 1725233,
+  "status": {
+   "approved": 174768
+  },
+  "new": 0,
+  "changed": 12069,
+  "removed": 0
  }
 ]
