@@ -1119,8 +1119,21 @@
    "status": {
     "approved": 174935
    }
+  },
+  {
+   "date": "2027-01-02",
+   "new": 194,
+   "changed": 105675,
+   "removed": 27,
+   "projects": 174935,
+   "downloads": 21964988187,
+   "followers": 4535175,
+   "versions": 1730625,
+   "status": {
+    "approved": 174935
+   }
   }
  ],
  "last_full": "2026-12-27",
- "census": "2027-01-01"
+ "census": "2027-01-02"
 }
